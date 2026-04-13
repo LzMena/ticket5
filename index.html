@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>subscription access control</title>
+    <link rel="stylesheet" href="css/styes.css">
+    <script src="js/index.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>Control de Acceso</h2>
+
+    <label>
+        <input type="checkbox" id="isPaid" />
+        Usuario ha pagado
+    </label>
+
+    <input type="text" id="plan" placeholder="Tipo de plan (básico o premium)"
+     />
+
+    <button onclick="checkAccess()">Verificar</button>
+
+    <div class="result" id="result"></div>
+</div>
+</body>
+</html>
